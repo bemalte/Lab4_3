@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Evto\\cpy\\Lab4_3sem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{917433C4-AC04-4E42-A9E3-66764E6E018C}|Lab4_3sem.vcxproj|C:\\Users\\Evto\\cpy\\Lab4_3sem\\employee_proc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{917433C4-AC04-4E42-A9E3-66764E6E018C}|Lab4_3sem.vcxproj|solutionrelative:employee_proc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917433C4-AC04-4E42-A9E3-66764E6E018C}|Lab4_3sem.vcxproj|C:\\Users\\Evto\\cpy\\Lab4_3sem\\Filosofy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{917433C4-AC04-4E42-A9E3-66764E6E018C}|Lab4_3sem.vcxproj|solutionrelative:Filosofy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917433C4-AC04-4E42-A9E3-66764E6E018C}|Lab4_3sem.vcxproj|C:\\Users\\Evto\\cpy\\Lab4_3sem\\prim.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{917433C4-AC04-4E42-A9E3-66764E6E018C}|Lab4_3sem.vcxproj|solutionrelative:prim.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Filosofy.cpp",
+              "DocumentMoniker": "C:\\Users\\Evto\\cpy\\Lab4_3sem\\Filosofy.cpp",
+              "RelativeDocumentMoniker": "Filosofy.cpp",
+              "ToolTip": "C:\\Users\\Evto\\cpy\\Lab4_3sem\\Filosofy.cpp",
+              "RelativeToolTip": "Filosofy.cpp",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAKYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-12T11:18:31.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "employee_proc.cpp",
+              "DocumentMoniker": "C:\\Users\\Evto\\cpy\\Lab4_3sem\\employee_proc.cpp",
+              "RelativeDocumentMoniker": "employee_proc.cpp",
+              "ToolTip": "C:\\Users\\Evto\\cpy\\Lab4_3sem\\employee_proc.cpp",
+              "RelativeToolTip": "employee_proc.cpp",
+              "ViewState": "AgIAAAECAAAAAAAAAAAAAIYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-11T00:15:20.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "prim.cpp",
+              "DocumentMoniker": "C:\\Users\\Evto\\cpy\\Lab4_3sem\\prim.cpp",
+              "RelativeDocumentMoniker": "prim.cpp",
+              "ToolTip": "C:\\Users\\Evto\\cpy\\Lab4_3sem\\prim.cpp",
+              "RelativeToolTip": "prim.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-09T09:46:37.108Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
